@@ -16,7 +16,7 @@
 - 💼 Completed an internship at **NextGen Analytics**
 - 🏆 Secured **2nd rank** in a poster presentation at a national-level event 
 - 🌱 Currently deepening my hands-on skills in AWS, Kubernetes, and CI/CD pipelines
-- 🎯 Goal: Grow into a strong Cloud/DevOps Engineer role, one automated pipeline at a time
+- 🎯 Goal: Grow into a strong Cloud/DevOps Engineer role
 - 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/shweta-bhakare)
 
 ---
@@ -46,20 +46,7 @@
 |---|---|
 | 🖥️ [SysGuard](https://github.com/shwetabhakare51/SysGuard.git) | A Flask + psutil system monitoring dashboard with real-time CPU/memory/disk/network tracking, email & Telegram alerting, and logging |
 
-
-
-
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shwetabhakare51&show_icons=true&theme=radical&count_private=true" alt="Shweta's GitHub Stats" width="450"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shwetabhakare51&layout=compact&theme=radical" alt="Top Languages" width="450"/>
-</p>
----
 
 <p align="center"><i>⭐ Open to Cloud/DevOps opportunities — let's connect!</i></p>
