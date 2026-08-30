@@ -44,8 +44,8 @@
 
 | Project | Description |
 |---|---|
-| 🖥️ [SysGuard](https://github.com/shwetabhakare51) | A Flask + psutil system monitoring dashboard with real-time CPU/memory/disk/network tracking, email & Telegram alerting, and logging |
-| ☁️ [Cloud Drive](https://github.com/shwetabhakare51) | A cloud-based file storage project |
+| 🖥️ [SysGuard](https://github.com/shwetabhakare51/SysGuard.git) | A Flask + psutil system monitoring dashboard with real-time CPU/memory/disk/network tracking, email & Telegram alerting, and logging |
+
 
 
 
@@ -54,14 +54,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shwetabhakare51&show_icons=true&theme=radical" alt="Shweta's GitHub Stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shwetabhakare51&theme=radical" alt="Shweta's Streak" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=shwetabhakare51&show_icons=true&theme=radical&count_private=true" alt="Shweta's GitHub Stats" width="450"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shwetabhakare51&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shwetabhakare51&layout=compact&theme=radical" alt="Top Languages" width="450"/>
 </p>
-
 ---
 
 <p align="center"><i>⭐ Open to Cloud/DevOps opportunities — let's connect!</i></p>
