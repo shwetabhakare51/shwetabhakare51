@@ -13,7 +13,7 @@
 
 - 🎓 B.Tech graduate, passionate about building and automating cloud infrastructure
 - ☁️ Certified in **Cloud Computing & DevOps** — NASSCOM FutureSkills Prime, scored **92%**
-- 💼 Completed an internship at **NextGen Analytics**
+- 💼 Completed an internship at **NextGen Analytix**
 - 🏆 Secured **2nd rank** in a poster presentation at a national-level event 
 - 🌱 Currently deepening my hands-on skills in AWS, Kubernetes, and CI/CD pipelines
 - 🎯 Goal: Grow into a strong Cloud/DevOps Engineer role
